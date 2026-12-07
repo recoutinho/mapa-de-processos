@@ -1,0 +1,89 @@
+{
+ "versao": "1",
+ "data": "2026-12-07",
+ "empresa": "Silva & Prado Advocacia (fictícia)",
+ "rodape": "Empresa, pessoas e casos fictícios, criados para demonstrar a ferramenta.",
+ "departamento": "Jurídico",
+ "responsavel": "Coordenação jurídica",
+ "objetivo": "Entregar peças dentro do prazo.",
+ "organograma": {
+  "nome": "Jurídico",
+  "desc": "Análise e peças.",
+  "filhos": [
+   {
+    "nome": "Advogados"
+   },
+   {
+    "nome": "Estagiários"
+   }
+  ]
+ },
+ "raias": [
+  "Jurídico"
+ ],
+ "etapas": [
+  {
+   "id": "A",
+   "raia": 0,
+   "col": 0,
+   "titulo": "Analisa o|caso",
+   "sub": "E-mail e|pasta"
+  },
+  {
+   "id": "B",
+   "raia": 0,
+   "col": 1,
+   "titulo": "Redige a|peça",
+   "sub": "Editor de|texto"
+  },
+  {
+   "id": "C",
+   "raia": 0,
+   "col": 2,
+   "titulo": "Revisa e|protocola",
+   "sub": "Sistema do|tribunal",
+   "trava": 1
+  }
+ ],
+ "ligacoes": [
+  [
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "C"
+  ]
+ ],
+ "recebe_de": [
+  {
+   "de": "Atendimento",
+   "o_que": "resumo do caso e documentos",
+   "etapa": "A"
+  }
+ ],
+ "entrega_a": [
+  {
+   "para": "Atendimento",
+   "o_que": "andamento para avisar o cliente",
+   "etapa": "C"
+  },
+  {
+   "para": "Financeiro",
+   "o_que": "honorários a cobrar",
+   "etapa": "C"
+  }
+ ],
+ "nao_mapeados": [],
+ "travas": [
+  {
+   "n": 1,
+   "tipo": "ETAPA SEM DONO",
+   "titulo": "Revisão fica para o fim",
+   "hoje": "Ninguém é dono da fila de revisão perto do prazo.",
+   "agente": "Aviso diário da fila, com responsável. A pessoa decide a ordem.",
+   "impacto": "alto",
+   "razao": "Põe o prazo em risco."
+  }
+ ]
+}

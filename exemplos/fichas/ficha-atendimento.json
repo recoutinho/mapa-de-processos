@@ -1,0 +1,79 @@
+{
+ "versao": "1",
+ "data": "2026-12-07",
+ "empresa": "Silva & Prado Advocacia (fictícia)",
+ "rodape": "Empresa, pessoas e casos fictícios, criados para demonstrar a ferramenta.",
+ "departamento": "Atendimento",
+ "responsavel": "Coordenação de atendimento",
+ "objetivo": "Responder cada novo contato no mesmo dia.",
+ "organograma": {
+  "nome": "Atendimento",
+  "desc": "Primeiro contato e documentos.",
+  "filhos": [
+   {
+    "nome": "Recepção"
+   },
+   {
+    "nome": "Triagem"
+   }
+  ]
+ },
+ "raias": [
+  "Atendimento"
+ ],
+ "etapas": [
+  {
+   "id": "A",
+   "raia": 0,
+   "col": 0,
+   "titulo": "Chega o|contato",
+   "sub": "WhatsApp e|e-mail"
+  },
+  {
+   "id": "B",
+   "raia": 0,
+   "col": 1,
+   "titulo": "Faz a|triagem",
+   "sub": "Anotações|soltas",
+   "trava": 1
+  },
+  {
+   "id": "C",
+   "raia": 0,
+   "col": 2,
+   "titulo": "Pede os|documentos",
+   "sub": "Lista feita|à mão"
+  }
+ ],
+ "ligacoes": [
+  [
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "C"
+  ]
+ ],
+ "recebe_de": [],
+ "entrega_a": [
+  {
+   "para": "Jurídico",
+   "o_que": "resumo do caso e documentos"
+  }
+ ],
+ "nao_mapeados": [
+  "Financeiro"
+ ],
+ "travas": [
+  {
+   "n": 1,
+   "tipo": "DADO FALTANDO",
+   "titulo": "Caso chega incompleto",
+   "hoje": "A triagem não tem roteiro e o advogado pergunta tudo de novo.",
+   "agente": "Roteiro de triagem que monta o resumo. Uma pessoa confere.",
+   "impacto": "alto",
+   "razao": "Atrasa a resposta ao novo cliente."
+  }
+ ]
+}
