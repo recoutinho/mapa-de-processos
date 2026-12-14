@@ -1,8 +1,16 @@
 # Mapa de Processos
 
-Organograma, fluxo de trabalho e pontos onde o processo trava. Criado pela re·co.
+**Descubra onde o trabalho trava na sua empresa.** A IA entrevista cada gestor, uma pergunta por vez, e desenha o mapa: quem faz o quê, por onde o pedido passa e onde ele fica parado. Gratuito, criado pela re·co.
 
-Para empresas com mais de um departamento: escritórios de advocacia, de contabilidade, agências, clínicas, prestadores de serviço e outros.
+### [Baixar o Mapa de Processos (ZIP)](https://github.com/recoutinho/mapa-de-processos/archive/refs/heads/main.zip)
+
+Quer testar sem instalar nada? Abra o [SKILL.md](SKILL.md), copie o texto, cole em uma conversa nova com a sua IA e escreva: "comece a entrevista do meu departamento".
+
+![Exemplo de mapa: organograma e caminho do pedido, com os pontos onde ele trava](exemplo-mapa.png)
+
+*Exemplo com um escritório fictício.*
+
+**Para quem é:** empresas com mais de um departamento, como escritórios de advocacia e de contabilidade, agências, clínicas e prestadores de serviço.
 
 ## Como funciona
 1. Cada gestor conversa com a IA, uma pergunta por vez (cerca de 10 minutos na versão rápida, 30 na completa).
@@ -12,7 +20,7 @@ Para empresas com mais de um departamento: escritórios de advocacia, de contabi
 
 ## Como usar (escolha a sua ferramenta)
 
-Baixe o repositório: botão verde **Code**, depois **Download ZIP**, e descompacte.
+[Baixe o ZIP](https://github.com/recoutinho/mapa-de-processos/archive/refs/heads/main.zip) e descompacte.
 
 ### Claude Code
 1. Na sua pasta de trabalho, crie `.claude/skills/mapa-de-processos/`.
